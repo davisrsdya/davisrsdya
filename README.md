@@ -1,3 +1,5 @@
 <p align="center">
   <img src="./Persona 3 Reload GIF.gif" alt="Persona" width="100%" />
 </p>
+
+![Davis's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra)
