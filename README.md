@@ -1,4 +1,4 @@
-## Help! My Contributtion is dissapearing 
+## Help! My Contributtion is dissapearing!
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davisrsdya/davisrsdya/output/pacman-contribution-graph-dark.svg" />
